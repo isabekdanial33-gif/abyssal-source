@@ -1,0 +1,11 @@
+"AppBuild"
+{
+	"AppID" "APP_ID_HERE"
+	"Desc" "ABYSSAL v1.0.0"
+	"ContentRoot" "..\..\release\ABYSSAL-win32-x64\"
+	"BuildOutput" "..\output\"
+	"Depots"
+	{
+		"DEPOT_ID_HERE" "depot_build_win.vdf"
+	}
+}

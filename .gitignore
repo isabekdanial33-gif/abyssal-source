@@ -1,0 +1,7 @@
+node_modules
+dist
+release
+.env*
+site/.vercel
+site/trailer.mp4
+*.log

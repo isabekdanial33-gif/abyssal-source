@@ -1,0 +1,16 @@
+API Name,Название (RU),Описание (RU),Name (EN),Description (EN),Hidden
+CH1_AWAKENING,Пробуждение,Выйти на связь по аварийной частоте.,Awakening,Make contact on the emergency frequency.,0
+CH2_PEOPLE,Люди под землёй,Спуститься в научный сектор.,People Underground,Descend into the research sector.,0
+CH3_LISTEN,Слушай внимательно,Добраться до станции «Глубинная».,Listen Closely,Reach Glubinnaya station.,0
+CH4_STATION,Станция без поездов,Пройти сервисным ходом С-3.,Station Without Trains,Pass through service passage S-3.,0
+CH5_DEEPER,Глубже,Спуститься к ядру.,Deeper,Descend to the core.,0
+END_EVACUATION,Эвакуация,Подняться на аварийной капсуле.,Evacuation,Ride the emergency capsule.,1
+END_ISOLATION,Изоляция,Запечатать ядро.,Isolation,Seal the core.,1
+END_TRANSMISSION,Передача,Отправить данные на поверхность.,Transmission,Send the data to the surface.,1
+END_SOURCE,Источник,Найти секретную концовку.,The Source,Find the secret ending.,1
+ALL_DOCS,Архивариус,Прочитать все документы.,Archivist,Read every document.,0
+ALL_RECS,Слушатель,Прослушать все записи.,The Listener,Play every recording.,0
+HIDE_FIRST,Тишина в шкафу,Впервые спрятаться в шкафу.,Silence in the Locker,Hide in a locker for the first time.,0
+DISTRACT,Иди на звук,Отвлечь существо брошенным предметом.,Follow the Sound,Distract the creature with a thrown object.,0
+VERIFIED,Настоящий голос,Отличить подлинные сообщения Морозовой от подделок.,The Real Voice,Tell Morozova's real messages from the fakes.,0
+NO_LIGHTS,Держись темноты,Пройти главу I, не включая основной свет.,Stay in the Dark,Finish Chapter I without turning on the main lights.,0
